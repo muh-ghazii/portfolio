@@ -37,7 +37,7 @@ export const heroBadges = [
 export const stats = [
   { value: 5, suffix: '', label: 'Proyek kuliah' },
   { value: 10, suffix: '', label: 'Sertifikat' },
-  { value: 4, suffix: '', label: 'Penghargaan' },
+  { value: 5, suffix: '', label: 'Penghargaan' },
   { value: 445, suffix: '+', label: 'Koneksi LinkedIn' },
 ]
 
@@ -149,6 +149,16 @@ export const projects = [
 ]
 
 export const awards = [
+  {
+    rank: '2',
+    rankLabel: 'Juara Harapan',
+    title: 'Juara Harapan 2 Health Innovation and Digital Solution (HIDS)',
+    issuer: 'M-PEARL 2026 · Fakultas Kedokteran dan Ilmu Kesehatan ULM',
+    date: 'Nov 2026',
+    level: 'Nasional',
+    desc: 'Cabang lomba inovasi kesehatan dan solusi digital di 1st M-PEARL, dengan tema "Cultivating Excellence, Healing Humanity".',
+    image: img('award-mpearl.jpg'),
+  },
   {
     rank: '1',
     rankLabel: 'Juara',
