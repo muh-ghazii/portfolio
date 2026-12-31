@@ -106,7 +106,7 @@ function Hero() {
               <span className="live-dot" title="Aktif" />
             </div>
           </Tilt>
-          <div className="float-chip glass fc-1"><b>Ketua</b> HMTI FT ULM 2026</div>
+          <div className="float-chip glass fc-1"><b>Demisioner</b> Ketua HMTI 2026</div>
           <div className="float-chip glass fc-2"><b>Juara 1</b> Essay Nasional</div>
           <SpinBadge text="SOFTWARE ENGINEER · UI/UX DESIGNER · ">
             <Arrow />
@@ -204,9 +204,7 @@ function About() {
           <Reveal className="b-card glass b-now" delay={260}>
             <h3 className="card-k">Sedang dijalani</h3>
             <ul className="now-list">
-              <li><i className="pulse" />Ketua HMTI FT ULM</li>
               <li><i className="pulse" />Samsung Innovation Campus Batch 8</li>
-              <li><i className="pulse" />GenBI Komisariat ULM</li>
             </ul>
           </Reveal>
         </div>

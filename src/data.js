@@ -26,7 +26,7 @@ export const navLinks = [
   { id: 'kontak', label: 'Kontak' },
 ]
 
-export const roles = ['Software Engineer', 'UI/UX Designer', 'Android Developer', 'Ketua HMTI 2026']
+export const roles = ['Software Engineer', 'UI/UX Designer', 'Android Developer', 'Demisioner Ketua HMTI']
 
 export const heroBadges = [
   'Penerima Beasiswa Bank Indonesia',
@@ -51,7 +51,7 @@ export const about = {
   paragraphs: [
     'Saya mahasiswa Teknologi Informasi di Universitas Lambung Mangkurat dengan minat besar pada software engineering, desain UI/UX, dan machine learning.',
     'Saya suka mengubah masalah rumit menjadi solusi yang berpusat pada pengguna: aplikasi Android dengan Kotlin dan Jetpack Compose, web dengan Laravel, dan pengalaman pengguna yang dirancang di Figma.',
-    'Di luar kode, saya membangun komunitas. Sebagai Google Student Ambassador dan Ketua HMTI, saya terbiasa menjembatani tim teknis dengan tujuan organisasi lewat public speaking dan koordinasi proyek.',
+    'Di luar kode, saya membangun komunitas. Lewat pengalaman sebagai Google Student Ambassador dan Ketua HMTI periode 2026, saya terbiasa menjembatani tim teknis dengan tujuan organisasi lewat public speaking dan koordinasi proyek.',
   ],
   focus: [
     { t: 'Android', d: 'Kotlin · Jetpack Compose' },
@@ -192,7 +192,7 @@ export const awards = [
 
 export const experience = [
   {
-    date: 'Jan 2026 – Sekarang',
+    date: 'Jan – Des 2026',
     title: 'Ketua Himpunan Mahasiswa Teknologi Informasi',
     org: 'HMTI FT ULM',
     place: 'Banjarmasin',
@@ -201,7 +201,6 @@ export const experience = [
       'Menjadi perwakilan utama mahasiswa dalam komunikasi dan kolaborasi dengan pimpinan fakultas.',
       'Memantau kinerja seluruh departemen agar sejalan dengan visi dan misi organisasi.',
     ],
-    current: true,
   },
   {
     date: 'Agt 2026 – Sekarang',
@@ -211,7 +210,7 @@ export const experience = [
     current: true,
   },
   {
-    date: 'Mei 2026 – Sekarang',
+    date: 'Mei – Des 2026',
     title: 'Anggota Divisi Kesehatan & Lingkungan',
     org: 'GenBI Komisariat ULM',
     place: 'Banjarmasin',
@@ -219,7 +218,6 @@ export const experience = [
       'Merancang dan menjalankan program kesehatan mahasiswa dan pelestarian lingkungan.',
       'Berkolaborasi dengan sesama awardee Beasiswa Bank Indonesia untuk dampak langsung di kampus dan masyarakat.',
     ],
-    current: true,
   },
   {
     date: 'Apr – Agt 2026',

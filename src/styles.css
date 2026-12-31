@@ -323,7 +323,7 @@ html.has-cursor, html.has-cursor a, html.has-cursor button { cursor: none; }
 .stat { padding: 18px 22px; border-left: 1px solid var(--line); }
 .stat:first-child { border-left: 0; }
 .stat b { display: block; font-size: clamp(30px, 3.4vw, 44px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
-.stat span { color: var(--muted); font-size: 14px; }
+.stat > span { color: var(--muted); font-size: 14px; }
 
 .scroll-cue { position: absolute; left: 50%; bottom: 18px; width: 26px; height: 42px; border-radius: 14px; border: 1.5px solid var(--faint); transform: translateX(-50%); }
 .scroll-cue span { position: absolute; left: 50%; top: 8px; width: 3px; height: 8px; border-radius: 2px; background: var(--text); transform: translateX(-50%); animation: wheel 1.8s ease-in-out infinite; }
