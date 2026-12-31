@@ -307,6 +307,18 @@ export const certificates = [
 
 export const research = [
   {
+    kind: 'Proposal Karya Inovasi',
+    event: 'Juara Harapan 2 HIDS · M-PEARL 2026 · FKIK ULM',
+    title: 'NapasCek: Aplikasi Penghitung Napas Balita Berbasis Deep Learning dan Conformal Prediction dari Video Ponsel',
+    role: 'Ketua tim · bersama Muhammad Nafis Putra & Muhammad Ibnu Sina',
+    desc: 'Rancangan aplikasi Android yang menghitung napas balita dari video ponsel untuk membantu petugas puskesmas mengenali napas cepat, salah satu tanda pneumonia. Kalau sinyalnya buruk atau hasilnya terlalu dekat ambang, aplikasi meminta petugas menghitung manual. Mesin analisisnya diuji pada 99 video bayi dari dataset publik AIR-125, dan antarmukanya berupa prototipe Figma. NapasCek belum divalidasi secara klinis dan bukan alat diagnosis.',
+    highlights: [['2,48 → 1,87', 'galat rata-rata (napas/menit)'], ['91,3%', 'cakupan zona ragu, target 90%'], ['99', 'video uji']],
+    tags: ['Deep Learning', 'YOLOv8-pose', 'Conformal Prediction', 'OpenCV', 'AI Kesehatan'],
+    cover: img('doc-napascek-1.jpg'),
+    pdf: doc('napascek-hids-mpearl-2026.pdf'),
+    pages: 26,
+  },
+  {
     kind: 'Lomba Karya Tulis Ilmiah',
     event: 'LKTI ACTION 2026 · Universitas Sebelas Maret',
     title: 'Tipologi Kesiapan Inklusi Keuangan Digital 38 Provinsi Berbasis Pembelajaran Mesin sebagai Dasar Penganggaran Berbasis Kinerja Mendukung Asta Cita',
