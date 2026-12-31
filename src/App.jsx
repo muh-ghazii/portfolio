@@ -108,7 +108,7 @@ function Hero() {
           </Tilt>
           <div className="float-chip glass fc-1"><b>Demisioner</b> Ketua HMTI 2026</div>
           <div className="float-chip glass fc-2"><b>Juara 1</b> Essay Nasional</div>
-          <SpinBadge text="SOFTWARE ENGINEER · UI/UX DESIGNER · ">
+          <SpinBadge text="SOFTWARE ENGINEER · DATA SCIENCE · ">
             <Arrow />
           </SpinBadge>
         </Reveal>
@@ -523,7 +523,7 @@ function Contact() {
         <Reveal className="contact-card glass-dark">
           <Label n="09">Kontak</Label>
           <h2 className="contact-title">Punya ide proyek<br />atau peluang? <span className="outline">Mari ngobrol.</span></h2>
-          <p>Terbuka untuk magang Software Engineer, kolaborasi proyek teknologi, dan kegiatan komunitas.</p>
+          <p>Terbuka untuk magang Software Engineer dan data, kolaborasi proyek teknologi, dan kegiatan komunitas.</p>
           <div className="contact-actions">
             <Magnetic strength={0.4}>
               <a className="big-cta" href={profile.linkedin} target="_blank" rel="noopener noreferrer">

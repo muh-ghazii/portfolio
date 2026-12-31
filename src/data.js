@@ -9,7 +9,7 @@ export const profile = {
   first: 'Muhammad Ghazi',
   last: 'Rakhmadi',
   photo: img('profile-almamater.jpg'),
-  headline: 'Mahasiswa Teknologi Informasi yang membangun aplikasi Android, web, dan antarmuka yang enak dipakai.',
+  headline: 'Mahasiswa Teknologi Informasi yang suka bikin aplikasi dan mengulik data.',
   location: 'Banjarbaru, Kalimantan Selatan',
   linkedin: 'https://www.linkedin.com/in/muhghazii/',
   email: '', // isi email Anda untuk memunculkan tombol Email
@@ -26,7 +26,7 @@ export const navLinks = [
   { id: 'kontak', label: 'Kontak' },
 ]
 
-export const roles = ['Software Engineer', 'UI/UX Designer', 'Android Developer', 'Demisioner Ketua HMTI']
+export const roles = ['Software Engineer', 'Data Enthusiast', 'Android Developer', 'Demisioner Ketua HMTI']
 
 export const heroBadges = [
   'Penerima Beasiswa Bank Indonesia',
@@ -43,21 +43,21 @@ export const stats = [
 
 export const marquee = [
   'Kotlin', 'Jetpack Compose', 'Laravel', 'PHP', 'Figma', 'JavaScript', 'Python',
-  'Java', 'SQL', 'HTML & CSS', 'QGIS', 'ArcGIS', 'C', 'UI/UX', 'Public Speaking', 'Kepemimpinan',
+  'Java', 'SQL', 'HTML & CSS', 'QGIS', 'ArcGIS', 'C', 'Power BI', 'Public Speaking', 'Kepemimpinan',
 ]
 
 export const about = {
-  title: 'Rasa ingin tahu teknis, dipadukan dengan kepemimpinan.',
+  title: 'Suka ngoding, makin betah sama data.',
   paragraphs: [
-    'Saya mahasiswa Teknologi Informasi di Universitas Lambung Mangkurat dengan minat besar pada software engineering, desain UI/UX, dan machine learning.',
-    'Saya suka mengubah masalah rumit menjadi solusi yang berpusat pada pengguna: aplikasi Android dengan Kotlin dan Jetpack Compose, web dengan Laravel, dan pengalaman pengguna yang dirancang di Figma.',
-    'Di luar kode, saya membangun komunitas. Lewat pengalaman sebagai Google Student Ambassador dan Ketua HMTI periode 2026, saya terbiasa menjembatani tim teknis dengan tujuan organisasi lewat public speaking dan koordinasi proyek.',
+    'Saya Ghazi, mahasiswa Teknologi Informasi di Universitas Lambung Mangkurat. Sekarang saya lagi fokus di dua hal: software engineering dan data.',
+    'Di software engineering, saya biasa bikin aplikasi Android pakai Kotlin dan web pakai Laravel. Di data, saya suka semuanya, dari bikin dashboard sampai melatih model machine learning. Saya juga lagi menyusun proposal riset deep learning untuk mendeteksi penyakit daun padi.',
+    'Selain itu, saya pernah jadi Ketua HMTI 2026 dan Google Student Ambassador. Dari sana saya banyak belajar bicara di depan orang dan kerja bareng tim.',
   ],
   focus: [
     { t: 'Android', d: 'Kotlin · Jetpack Compose' },
     { t: 'Web', d: 'Laravel · PHP · JavaScript' },
-    { t: 'Desain', d: 'Figma · UI/UX · PRD' },
-    { t: 'Data', d: 'Python · SQL · GIS' },
+    { t: 'Data', d: 'Python · SQL · Power BI · Tableau' },
+    { t: 'ML & DL', d: 'XGBoost · K-Means · YOLO26' },
   ],
   languages: [
     { name: 'Bahasa Indonesia', level: 'Profesional mahir', pct: 100 },
