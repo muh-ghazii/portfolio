@@ -611,6 +611,8 @@ html.has-cursor, html.has-cursor a, html.has-cursor button { cursor: none; }
 .paper-cover:hover img { transform: scale(1.04); }
 .paper-body { padding: 14px 14px 10px 0; }
 .paper-plain .paper-body { padding: 0; }
+/* kartu gelap tetap gelap di tema terang, jadi label topiknya perlu teks terang */
+[data-theme='light'] .paper-plain .chip.glass { color: #eef2f8; background: rgba(255,255,255,.1); backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.2); }
 .paper-k { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; font-size: 14px; font-weight: 600; }
 .paper h3 { font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2; letter-spacing: -0.02em; margin: 16px 0 6px; }
 .paper-role { color: var(--accent-2); font-weight: 600; font-size: 15px; }
