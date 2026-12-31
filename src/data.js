@@ -331,10 +331,10 @@ export const research = [
 
 export const dataWorks = [
   {
-    title: 'Dashboard Penjualan Coffee Shop',
+    title: 'Dashboard Penjualan Coffee Shop Marcapada',
     tool: 'Python · Plotly',
-    desc: 'Analisis 149.116 transaksi dari tiga toko selama Januari–Juni 2023 dengan total pendapatan sekitar $698.800. Dashboard memetakan tren harian beserta rata-rata bergerak 7 hari, pendapatan per bulan, toko, kategori, dan tipe produk, serta heatmap hari × jam yang menunjukkan puncak penjualan pukul 08.00–10.00.',
-    highlights: [['149 rb', 'transaksi'], ['$699 rb', 'pendapatan'], ['+104%', 'Jan → Jun']],
+    desc: 'Studi kasus penjualan coffee shop dengan tiga cabang: Banjarmasin, Banjarbaru, dan Kotabaru. Isinya 149.116 transaksi selama Januari–Juni 2023 dengan total pendapatan sekitar Rp6,99 miliar. Nama cabang dan nilai rupiahnya disesuaikan untuk studi kasus. Dashboard memetakan tren harian beserta rata-rata bergerak 7 hari, pendapatan per bulan, cabang, kategori, dan tipe produk, serta heatmap hari × jam yang menunjukkan puncak penjualan pukul 08.00–10.59.',
+    highlights: [['149 rb', 'transaksi'], ['Rp6,99 M', 'pendapatan'], ['+104%', 'Jan → Jun']],
     tags: ['Python', 'Pandas', 'Plotly', 'Analisis Penjualan'],
     images: [img('data-coffee-full.jpg'), img('data-coffee-trend.jpg'), img('data-coffee-heatmap.jpg')],
     links: [{ label: 'Buka dashboard interaktif', href: doc('dashboard-coffee-shop.html') }],
