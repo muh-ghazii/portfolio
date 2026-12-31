@@ -38,7 +38,7 @@ export const stats = [
   { value: 7, suffix: '', label: 'Proyek' },
   { value: 10, suffix: '', label: 'Sertifikat' },
   { value: 5, suffix: '', label: 'Penghargaan' },
-  { value: 445, suffix: '+', label: 'Koneksi LinkedIn' },
+  { value: 459, suffix: '+', label: 'Koneksi LinkedIn' },
 ]
 
 export const marquee = [
