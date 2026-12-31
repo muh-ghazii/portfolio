@@ -35,7 +35,7 @@ export const heroBadges = [
 ]
 
 export const stats = [
-  { value: 5, suffix: '', label: 'Proyek kuliah' },
+  { value: 7, suffix: '', label: 'Proyek' },
   { value: 10, suffix: '', label: 'Sertifikat' },
   { value: 5, suffix: '', label: 'Penghargaan' },
   { value: 445, suffix: '+', label: 'Koneksi LinkedIn' },
